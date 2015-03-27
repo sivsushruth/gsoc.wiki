@@ -2,12 +2,12 @@
 
 * Your Name: Sushruth Sivaramakrishnan
 * Email Address: sivsushruth@gmail.com
-* GitHub Username: sivsushruth
-* Twitter Username: @sivsushruth
+* GitHub Username: [sivsushruth](https://github.com/sivsushruth)
+* Twitter Username: [@sivsushruth](https://twitter.com/sivsushruth)
 * IRC Nickname: sivsushruth (#ruby, #rubyonrails)
-* Webpage/Blog: http://sushruth.me
+* Webpage/Blog: [sushruth.me](http://sushruth.me)
 * College/University: Birla Institute of Technology & Science, Pilani - Goa, India
-* Subject/Major: Computer Scince
+* Subject/Major: Computer Science
 
 ## Project
 
@@ -59,7 +59,7 @@ Rails_panel is a chrome extension that sits on the developer console and shows a
 
 The extension will send an initial request to get the routes details and so on, and will be using good old fashioned polling to get more data as required.
 
-We also have pry-remote and I see a lot of functioanlity that we need that is present in this gem.
+We also have pry-remote and I see a lot of functionality that we need that is present in this gem.
 
 I see this project as an act of gluing together different parts from different gems present.
 
@@ -71,7 +71,7 @@ These are the first 5 steps that I need to follow.
 2) Start with the either the Chrome or Firefox extension first.
 3) Integrate the web-console with the extension.
 4) Show dev logs in the extension
-5) Show routes details and controller and actions relevent to the request.
+5) Show routes details and controller and actions relevant to the request.
 
 There needs to be tremendous amounts of research and discussion for each of the steps though. 
 
@@ -131,7 +131,7 @@ I have been actively helping people on the rails and ruby IRC on freenode and ha
 
 This project should take around 6-7 weeks and I have already started with the research work and should get to some concrete discussions in a less than a week.
 
-I intent to devote atleast 45 hours a week towards Rails
+I intend to devote at least 45 hours a week towards Rails
 
 ### Place of stay during GSOC
 
@@ -157,15 +157,15 @@ I have been interacting with the Rails contributors for a decent amount of time 
 
 ### Why did you choose Ruby on Rails as a mentoring organization?
 
-I have been doing Rails and Ruby over 1.5 years now and it has helped me in a lot of ways. I am a part of a fast growing startup, managing the entire entreprise solution from end to end and managing 2 developers. Rails has tremendously helped me grow professionaly and I think I need to give back something to the opensource community maintaning rails itself. Hence I have been trying to help as many people as possible on the IRC (nick mentioned above). I see GSoC as yet another way I can help Rails grow, but also seek some monetory aid for myself.
+I have been working with Ruby and Ruby on Rails for over 1.5 years now and it has helped me in a lot of ways. I am a part of a fast growing startup, managing the entire enterprise solution from end to end and managing 2 developers. Rails has tremendously helped me grow professionally and I think I need to give back something to the opensource community maintaining rails itself. Hence I have been trying to help as many people as possible on the IRC (nick mentioned above). I see GSoC as yet another way I can help Rails grow, but also seek some monetary aid for myself.
 
 ### Why me?
 
 I deliver.
 
-I have been reading through the codebase for sevreal months now, fixed the documentation in couple of places and have been literally reading through each issue and PR submitted over the last several months. I am pretty familiar with a few parts of Rails, especially ActiveSupport.
+I have been reading through the code base for several months now, fixed the documentation in couple of places and have been literally reading through each issue and PR submitted over the last several months. I am pretty familiar with a few parts of Rails, especially ActiveSupport.
 
-I am a tech reviwer for [Rails 4 in Action](http://www.manning.com/bigg2/) by Ryan Bigg, Yehuda Katz, and Steve Klabnik. I am testing the entire book on Windows and I am also trying to write the Rails installation guides for Windows for the book.
+I am a tech reviewer for [Rails 4 in Action](http://www.manning.com/bigg2/) by Ryan Bigg, Yehuda Katz, and Steve Klabnik. I am testing the entire book on Windows and I am also trying to write the Rails installation guides for Windows for the book.
 
 I have a blog at [sushruth.me](http://sushruth.me) that has a focus on Rails guys on Windows.
 
