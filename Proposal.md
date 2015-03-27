@@ -68,10 +68,15 @@ I see this project as an act of gluing together different parts from different g
 These are the first 5 steps that I need to follow.
 
 1) Read thoroughly through all the above stated gems and note down the list of functionalities that we can adopt from them.
+
 2) Start with the either the Chrome or Firefox extension first.
+
 3) Integrate the web-console with the extension.
-4) Show dev logs in the extension
+
+4) Show logs in the extension(can be toggled).
+
 5) Show routes details and controller and actions relevant to the request.
+
 
 There needs to be tremendous amounts of research and discussion for each of the steps though. 
 
