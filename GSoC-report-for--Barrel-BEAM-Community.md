@@ -13,18 +13,21 @@ My goal was take on the task of adding Elixir support to Barrel. The project exc
 Working on Barrel DB with other contributors was probably the best thing I could have done this summers.
 Continuous collaboration and development alongside experienced members of the BEAM community was very exciting. 
 
+***
+
 The work first got started with me updating docs and adding live websocket logs over the admin dashboard. Relevent PRs and commits are as follows:
 
 * Adding Mix Support, CT, EUnit, Travis support, sample app, barrelJS support, compiler 
 * Revert HUT usage
-* Abstract logging and replaced all lager:<level> calls with ?log(level,
 * Allow elixir embed and cleanup code
 * Added barrel_websocket and websocket broadcast
 * Lager event handler to broadcast
-* Allow formatted results for _log
-* Use couch_util:json_apply_field instead of duplicate code
 * Add codemirror to existing text areas
+* Allow formatted results for log
+* Use couch_util:json_apply_field instead of duplicate code
+* Abstract logging and replaced all lager:<level> calls with ?log(level
 
+***
 
 
 * https://github.com/barrel-db/barrel-platform/commit/9685be4d83ec8d2569a9beeaa5d2b30d4b84acd6
@@ -46,6 +49,8 @@ The work first got started with me updating docs and adding live websocket logs 
 * https://github.com/barrel-db/barrel-platform/commit/7151aa2f9b8a254c452f4f18007c493afe389c86
 * https://github.com/barrel-db/barrel-platform/commit/9bdd1f0f5d61bcc1e0c52217a064914b05f2538f
 * https://github.com/barrel-db/barrel-platform/commit/6c5f6dfdb1e9ae1bf2b87e317838a53da190736e
+
+***
 
 I then had to create plugin to allow rebar3 to use Elixir and Mix dependencies. This is a seperate repo with active development. 
 
@@ -100,6 +105,8 @@ Relevent commits are as follows:
 * https://github.com/barrel-db/rebar3_elixir_compile/commit/63338379d8b83dab8a81fc1be750c839a167d11d
 * https://github.com/barrel-db/rebar3_elixir_compile/commit/f11991ddfcb68ed57b187cecd0dc3567bc145bdd
 
+***
+
 **Barrel Admin**
 
 Added text editors and linting
@@ -109,6 +116,8 @@ Added websocket connection for logs
 * https://github.com/barrel-db/barrel_admin/commit/04ac7a7c724c83f4a5e1ee94f9a9a14cb9f75511
 * https://github.com/barrel-db/barrel_admin/commit/e55841f43567c07864f61c6da99dcc9f41585ff6
 * https://github.com/barrel-db/barrel_admin/commit/ae5bd2d2cf92344779bbf323a78c6790bd3bf30a
+
+***
 
 **Hooks**
 
@@ -126,6 +135,8 @@ Fix function check bug and introduce Elixir
 * https://github.com/sivsushruth/hooks/commit/776ec7dda424f61817553f3950c7893f60be5751
 * https://github.com/sivsushruth/hooks/commit/32b71b2f3bcdd814298cd4eae90b09b9f098af82
 * https://github.com/sivsushruth/hooks/commit/2ca450cf4ceec9eb0b8957861a6bf8f80e47e6c8
+
+***
 
 **Other useful links(Repos, issues, discussions, codes)(Contributor or maintainer)**
 
@@ -152,7 +163,9 @@ Fix function check bug and introduce Elixir
 * https://github.com/barrel-db/rebar3_elixir_compile/issues/11
 * https://github.com/barrel-db/rebar3_elixir_compile/issues/1
 
-In Progress/Pending goals include:
+***
+
+**In Progress/Pending goals include:**
 
 * Filter and validations along with helpers in Elixir for barrel. 
 * Start using rebar3_elixir_compile with barrel platform
