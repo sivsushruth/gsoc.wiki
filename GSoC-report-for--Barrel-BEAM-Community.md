@@ -137,10 +137,7 @@ Fix function check bug and introduce Elixir
 * https://github.com/barrel-db/barrel_admin
 * https://github.com/barrel-db/barrel_ex
 * https://github.com/sivsushruth/consolex
-
-
 * https://github.com/barrel-db/jiffy/commit/2dc0608f8a11fb5e9c8ebbeb498a811e5e876df8
-
 * https://barrel-db.atlassian.net/browse/BAR-53
 * https://barrel-db.atlassian.net/browse/BAR-58
 * https://barrel-db.atlassian.net/browse/BAR-57
@@ -154,3 +151,10 @@ Fix function check bug and introduce Elixir
 * https://github.com/barrel-db/rebar3_elixir_compile/issues/8
 * https://github.com/barrel-db/rebar3_elixir_compile/issues/11
 * https://github.com/barrel-db/rebar3_elixir_compile/issues/1
+
+In Progress/Pending goals include:
+
+* Filter and validations along with helpers in Elixir for barrel. 
+* Start using rebar3_elixir_compile with barrel platform
+
+
