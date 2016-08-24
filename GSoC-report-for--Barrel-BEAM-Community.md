@@ -10,6 +10,8 @@ I cannot say how instrumental the entire team was, especially my mentor benoitc 
 
 My goal was take on the task of adding Elixir support to Barrel. The project exceeded expectations in majority of sub tasks and a final few tasks are in progress. We have achieved to push the borders of the Erlang and Elixir world through our collective open source contributions. A lot of things have been introduced first time to the BEAM community and I hope the work is not only beneficial to Barrel DB consumers, but also the entire BEAM community in general. 
 
+We are very close to a release, probably in the next few days. We have entire new core, support for Elixir robust replication and much more.
+
 Working on Barrel DB with other contributors was probably the best thing I could have done this summers.
 Continuous collaboration and development alongside experienced members of the BEAM community was very exciting. 
 
